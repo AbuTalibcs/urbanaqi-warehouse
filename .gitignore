@@ -1,0 +1,26 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets (NEVER commit the real .env)
+.env
+.env.*
+!.env.example
+
+# dbt local artifacts
+dbt_project/target/
+dbt_project/logs/
+dbt_project/profiles.yml
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/          # optional — decide and document your choice
+
+# Test artifacts
+.pytest_cache/
+coverage.xml
