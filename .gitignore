@@ -19,8 +19,8 @@ dbt_project/profiles.yml
 # OS / editor junk
 .DS_Store
 Thumbs.db
-.vscode/          # optional — decide and document your choice
-
+# .vscode/ is optional — decide and document your choice 
+.vscode/
 # Test artifacts
 .pytest_cache/
 coverage.xml
